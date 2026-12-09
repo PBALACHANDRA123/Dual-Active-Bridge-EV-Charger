@@ -2,15 +2,16 @@
 
 AI-assisted portfolio reconstruction; not original historical source code.
 
-Educational normalized ideal single-phase-shift power curve, not a hardware design or validated 3.3 kW simulation. Original MATLAB/Simulink and hardware files were not supplied. No electrical construction or operating instructions.
+## Scope
+Normalized ideal mathematical curve only. Python tests check endpoints and monotonicity; original simulation and MATLAB execution remain unverified. No construction or operation guidance.
 
-## Setup
-Python 3.10+. Install dependencies: `pip install -r requirements.txt`.
+## Run locally
+Python 3.11 or compatible environment.
+```sh
+python -m pip install -r requirements.txt
+python -m unittest discover -v
+python main.py
+```
 
-## Tests
-`python -m unittest -v`
-
-## Documentation
-See docs/design.md. Historical resume metrics are not independently reproduced.
-
-MATLAB equivalent included; MATLAB execution not verified.
+## Evidence and limitations
+Historical resume metrics are not independently reproduced. See [design](docs/design.md) and [contributions](docs/contributions.md). Local evaluation results are specific to the stated workload and environment.
